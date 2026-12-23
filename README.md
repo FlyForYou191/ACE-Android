@@ -1,6 +1,6 @@
 # ACE 移动端
 
-ACE 的移动端安装包，配合桌面端使用（桌面端在 [ACE-release](https://github.com/FlyForYou191/ACE-release)）。同一局域网内直连，可投屏、远程操作。
+ACE 的移动端安装包，配合桌面端使用（桌面端在 [ACE-Desktop](https://github.com/FlyForYou191/ACE-Desktop)）。同一局域网内直连，可投屏、远程操作。
 
 ## 下载
 
