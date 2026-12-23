@@ -1,22 +1,22 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-23T18:43:25+08:00",
+  "generated_at": "2026-12-23T18:48:33+08:00",
   "base_url": "https://raw.githubusercontent.com/FlyForYou191/ACE-Android/main/",
   "channels": {
     "stable": {
       "android": {
-        "version": "4.2.0",
-        "version_code": 157,
+        "version": "4.2.1",
+        "version_code": 158,
         "package": "com.perfagent",
         "min_version": "3.24.2",
-        "file": "ACE-4.2.0.apk",
+        "file": "ACE-4.2.1.apk",
         "size": 1129601,
-        "sha256": "f9b990ca8e5d74ec3d7854efaf0f0e7ec42a24e4757cb04011eab79621364b88",
-        "notes": "手机端代码加固：开启 R8 混淆与资源压缩，类名/字段/方法名全部改短、类归到根包，release 包去掉调试日志；功能不变。",
-        "published_at": "2026-12-23T18:43:25+08:00",
+        "sha256": "aa47c8ce34754469e8a6939bc24020e838c39319bab3aa60ca1bdf6f132eec2f",
+        "notes": "移动端 4.2.1：安装包加固（代码混淆 + 资源压缩），版本与更新源修正",
+        "published_at": "2026-12-23T18:48:33+08:00",
         "signer_sha256": "f3c204e1bf5bf413acd2625994cafbd4a9e127009899ae49773923c1f7577ab0",
-        "url": "https://github.com/FlyForYou191/ACE-Android/releases/download/android-v4.2.0/ACE-4.2.0.apk",
-        "release_tag": "android-v4.2.0"
+        "url": "https://github.com/FlyForYou191/ACE-Android/releases/download/android-v4.2.1/ACE-4.2.1.apk",
+        "release_tag": "android-v4.2.1"
       }
     }
   }
