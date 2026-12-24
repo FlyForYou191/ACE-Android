@@ -1,22 +1,22 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-23T18:58:54+08:00",
+  "generated_at": "2026-12-24T18:56:18+08:00",
   "base_url": "https://raw.githubusercontent.com/FlyForYou191/ACE-Android/main/",
   "channels": {
     "stable": {
       "android": {
-        "version": "4.2.2",
-        "version_code": 159,
+        "version": "4.2.3",
+        "version_code": 160,
         "package": "com.perfagent",
         "min_version": "3.24.2",
-        "file": "ACE-4.2.2.apk",
-        "size": 1129605,
-        "sha256": "adb5f88dbdc09cc1b081709cc70cef5cf2e2793faaf04580954d06beb23c2fb0",
-        "notes": "移动端 4.2.2：更新源改为 ACE-Android 仓库（两个仓库各自只放一端）",
-        "published_at": "2026-12-23T18:55:58+08:00",
+        "file": "ACE-4.2.3.apk",
+        "size": 1133697,
+        "sha256": "0ae4109d0cbd7f43b6a028955600bcf226a52f634f17398c17a3b13aa75cf8d2",
+        "notes": "移动端 4.2.3：修复侧边目录按钮点不中、悬浮窗设置无法折叠；重排设置/调控/互联/信息页布局",
+        "published_at": "2026-12-24T18:56:18+08:00",
         "signer_sha256": "f3c204e1bf5bf413acd2625994cafbd4a9e127009899ae49773923c1f7577ab0",
-        "url": "https://github.com/FlyForYou191/ACE-Android/releases/download/android-v4.2.2/ACE-4.2.2.apk",
-        "release_tag": "android-v4.2.2"
+        "url": "https://github.com/FlyForYou191/ACE-Android/releases/download/android-v4.2.3/ACE-4.2.3.apk",
+        "release_tag": "android-v4.2.3"
       }
     }
   }
