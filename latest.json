@@ -1,22 +1,22 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-28T04:22:21+08:00",
+  "generated_at": "2026-12-28T04:53:37+08:00",
   "base_url": "https://raw.githubusercontent.com/FlyForYou191/ACE-Android/main/",
   "channels": {
     "stable": {
       "android": {
-        "version": "4.4.0",
-        "version_code": 163,
+        "version": "4.5.0",
+        "version_code": 164,
         "package": "com.perfagent",
         "min_version": "3.24.2",
-        "file": "ACE-4.4.0.apk",
-        "size": 1137793,
-        "sha256": "bbf906cbefb96cb1f5b1a81f95121f5abb43ac4ea1c3bfe0c7ff553977be4a03",
-        "notes": "ACE 移动端 4.4.0：悬浮窗设置「预计关机时间进度条」改名「预计关机时间」；概览页功耗卡与悬浮窗真正显示预计关机时间（充电/满电显示状态，放电按剩余容量÷电流估算）；原「信息」页收敛为概览页顶部「主要信息」卡；「监控」更名「概览」，第 4 个页签改为「设置」，原右上角齿轮设置页搬入设置页签；内核接口卡保留在设置页底部。",
-        "published_at": "2026-12-28T04:22:21+08:00",
+        "file": "ACE-4.5.0.apk",
+        "size": 1145989,
+        "sha256": "b06f17a3045804842e7b28d05af423dcf5169606ad9fecea8e1a344ea6928511",
+        "notes": "移动端 4.5.0：本机信息改名、进程页搜索/系统/排序（底部停靠卡片）、真实图标与 CPU/内存/GPU/耗电/存储/网络排序、调频页重做只读 CPU/GPU 频率并清理旧锁频代码、恢复切换统计图振动反馈",
+        "published_at": "2026-12-28T04:53:37+08:00",
         "signer_sha256": "f3c204e1bf5bf413acd2625994cafbd4a9e127009899ae49773923c1f7577ab0",
-        "url": "https://github.com/FlyForYou191/ACE-Android/releases/download/android-v4.4.0/ACE-4.4.0.apk",
-        "release_tag": "android-v4.4.0"
+        "url": "https://github.com/FlyForYou191/ACE-Android/releases/download/android-v4.5.0/ACE-4.5.0.apk",
+        "release_tag": "android-v4.5.0"
       }
     }
   }
