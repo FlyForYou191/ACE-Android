@@ -1,22 +1,22 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-24T18:56:18+08:00",
+  "generated_at": "2026-12-28T03:25:15+08:00",
   "base_url": "https://raw.githubusercontent.com/FlyForYou191/ACE-Android/main/",
   "channels": {
     "stable": {
       "android": {
-        "version": "4.2.3",
-        "version_code": 160,
+        "version": "4.2.4",
+        "version_code": 161,
         "package": "com.perfagent",
         "min_version": "3.24.2",
-        "file": "ACE-4.2.3.apk",
-        "size": 1133697,
-        "sha256": "0ae4109d0cbd7f43b6a028955600bcf226a52f634f17398c17a3b13aa75cf8d2",
-        "notes": "移动端 4.2.3：修复侧边目录按钮点不中、悬浮窗设置无法折叠；重排设置/调控/互联/信息页布局",
-        "published_at": "2026-12-24T18:56:18+08:00",
+        "file": "ACE-4.2.4.apk",
+        "size": 1137793,
+        "sha256": "525980999dc3032164e4248c1dc0e75f576524021dcd3a4c6eaf8d534c61e463",
+        "notes": "ACE Android 4.2.4：监控页目录恢复旧版外观——左缘呼吸金色箭头把手、88dp 左侧渐变面板、等宽粗体目录项、当前项随滚动金色高亮、单击跳转/双击收起、左滑关闭；仅监控页显示目录。",
+        "published_at": "2026-12-28T03:25:15+08:00",
         "signer_sha256": "f3c204e1bf5bf413acd2625994cafbd4a9e127009899ae49773923c1f7577ab0",
-        "url": "https://github.com/FlyForYou191/ACE-Android/releases/download/android-v4.2.3/ACE-4.2.3.apk",
-        "release_tag": "android-v4.2.3"
+        "url": "https://github.com/FlyForYou191/ACE-Android/releases/download/android-v4.2.4/ACE-4.2.4.apk",
+        "release_tag": "android-v4.2.4"
       }
     }
   }
