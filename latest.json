@@ -1,22 +1,22 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-28T03:59:25+08:00",
+  "generated_at": "2026-12-28T04:22:21+08:00",
   "base_url": "https://raw.githubusercontent.com/FlyForYou191/ACE-Android/main/",
   "channels": {
     "stable": {
       "android": {
-        "version": "4.3.0",
-        "version_code": 162,
+        "version": "4.4.0",
+        "version_code": 163,
         "package": "com.perfagent",
         "min_version": "3.24.2",
-        "file": "ACE-4.3.0.apk",
-        "size": 1141893,
-        "sha256": "cd7f9ddb12b4cd9baa98048cfd551f840da1b68665713c01603cab01bffc448d",
-        "notes": "1. 悬浮窗设置去掉多余的「显示」前缀\n2. 调控页拆分为顶部并列的「调频」「进程」两个子页，记住上次选择\n3. 扫描进程列表增加图标：真实应用图标 + 原生进程首字母徽章，统一 28dp 铺满\n4. 悬浮窗文本按实际宽度自动增列、各列等分铺满，不再限制最多 3 列和右侧留白；横屏自动增列\n5. 重做右下角拖拽缩放，窄窗自动加行/减列",
-        "published_at": "2026-12-28T03:59:25+08:00",
+        "file": "ACE-4.4.0.apk",
+        "size": 1137793,
+        "sha256": "bbf906cbefb96cb1f5b1a81f95121f5abb43ac4ea1c3bfe0c7ff553977be4a03",
+        "notes": "ACE 移动端 4.4.0：悬浮窗设置「预计关机时间进度条」改名「预计关机时间」；概览页功耗卡与悬浮窗真正显示预计关机时间（充电/满电显示状态，放电按剩余容量÷电流估算）；原「信息」页收敛为概览页顶部「主要信息」卡；「监控」更名「概览」，第 4 个页签改为「设置」，原右上角齿轮设置页搬入设置页签；内核接口卡保留在设置页底部。",
+        "published_at": "2026-12-28T04:22:21+08:00",
         "signer_sha256": "f3c204e1bf5bf413acd2625994cafbd4a9e127009899ae49773923c1f7577ab0",
-        "url": "https://github.com/FlyForYou191/ACE-Android/releases/download/android-v4.3.0/ACE-4.3.0.apk",
-        "release_tag": "android-v4.3.0"
+        "url": "https://github.com/FlyForYou191/ACE-Android/releases/download/android-v4.4.0/ACE-4.4.0.apk",
+        "release_tag": "android-v4.4.0"
       }
     }
   }
