@@ -1,22 +1,22 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-28T05:37:33+08:00",
+  "generated_at": "2026-12-28T05:54:12+08:00",
   "base_url": "https://raw.githubusercontent.com/FlyForYou191/ACE-Android/main/",
   "channels": {
     "stable": {
       "android": {
-        "version": "4.6.3",
-        "version_code": 168,
+        "version": "4.7.0",
+        "version_code": 169,
         "package": "com.perfagent",
         "min_version": "3.24.2",
-        "file": "ACE-4.6.3.apk",
-        "size": 1154177,
-        "sha256": "af26b7205bce457b60261d54c97266906237eef78d82ec46835ea4b8bdb68fd3",
-        "notes": "移动端 4.6.3：调频页 CPU 核心拓扑图动画改为逐帧平滑。每秒采样后按指数缓动逐帧逼近目标值：占用填充高度、边框与填充温度颜色、数值文字连续过渡，不再整格跳变；几何按屏幕刷新率（实测 120Hz）重绘，文字约 30fps 刷新；页面不可见/切后台自动停帧并吸附到最新值，重新显示不拖影；文字缓存与字体复用避免逐帧分配造成 GC 卡顿。实测 5 秒 596 帧、Janky 0.67%、90% 帧耗时 9ms。",
-        "published_at": "2026-12-28T05:37:33+08:00",
+        "file": "ACE-4.7.0.apk",
+        "size": 1166465,
+        "sha256": "17c43e35592a1f06b725757b58bb8b9f1d2fd28fa48f2e50602f0f40630ec780",
+        "notes": "移动端 4.7.0：进程扫描按应用/进程合并重复项，支持展开查看子进程；概览「本机信息」右上角新增「详情」进入「本机详情信息」页。",
+        "published_at": "2026-12-28T05:54:12+08:00",
         "signer_sha256": "f3c204e1bf5bf413acd2625994cafbd4a9e127009899ae49773923c1f7577ab0",
-        "url": "https://github.com/FlyForYou191/ACE-Android/releases/download/android-v4.6.3/ACE-4.6.3.apk",
-        "release_tag": "android-v4.6.3"
+        "url": "https://github.com/FlyForYou191/ACE-Android/releases/download/android-v4.7.0/ACE-4.7.0.apk",
+        "release_tag": "android-v4.7.0"
       }
     }
   }
