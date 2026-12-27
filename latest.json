@@ -1,22 +1,22 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-28T05:16:21+08:00",
+  "generated_at": "2026-12-28T05:20:16+08:00",
   "base_url": "https://raw.githubusercontent.com/FlyForYou191/ACE-Android/main/",
   "channels": {
     "stable": {
       "android": {
-        "version": "4.6.0",
-        "version_code": 165,
+        "version": "4.6.1",
+        "version_code": 166,
         "package": "com.perfagent",
         "min_version": "3.24.2",
-        "file": "ACE-4.6.0.apk",
-        "size": 1150085,
-        "sha256": "34e1505342cdd207fa772d8a6eb8b76ae753c9ffd0ebef86c4cdafca1f1c5b0f",
-        "notes": "移动端 4.6.0：调频页 CPU 核心拓扑可视化。按核心簇自动识别超大核/大核/小核（不写死核心编号）：超大核与大核画正方形，小核画圆形，各簇内等分屏幕宽度；边框实心且颜色随温度由绿变红，内部自下而上按核心占用率填充；图形内显示 CPU 序号、频率、温度、占用。每核温度暂取 CPU 传感器统一值。",
-        "published_at": "2026-12-28T05:16:21+08:00",
+        "file": "ACE-4.6.1.apk",
+        "size": 1150081,
+        "sha256": "83d5f56092cfe56c50d5a1d97c4cbeb1e2e582e3f36cd669930a2660d68c8e2d",
+        "notes": "移动端 4.6.1：修正调频页 CPU 核心簇排版。超大核固定按 2 列（半屏宽，双超大核各占半屏），大核与小核固定按 4 列（四等分屏宽）；实际核数少于基准列数时（如 K60 的 3 颗大核）核心图形按 1/4 宽度绘制，剩余宽度平均分到两侧和核间，不再拉伸成 1/3。核心数超过基准列数时自动按实际核数等分铺满。",
+        "published_at": "2026-12-28T05:20:16+08:00",
         "signer_sha256": "f3c204e1bf5bf413acd2625994cafbd4a9e127009899ae49773923c1f7577ab0",
-        "url": "https://github.com/FlyForYou191/ACE-Android/releases/download/android-v4.6.0/ACE-4.6.0.apk",
-        "release_tag": "android-v4.6.0"
+        "url": "https://github.com/FlyForYou191/ACE-Android/releases/download/android-v4.6.1/ACE-4.6.1.apk",
+        "release_tag": "android-v4.6.1"
       }
     }
   }
