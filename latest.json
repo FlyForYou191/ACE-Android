@@ -1,22 +1,22 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-28T07:41:56+08:00",
+  "generated_at": "2026-12-28T08:17:25+08:00",
   "base_url": "https://raw.githubusercontent.com/FlyForYou191/ACE-Android/main/",
   "channels": {
     "stable": {
       "android": {
-        "version": "4.8.2",
-        "version_code": 172,
+        "version": "4.9.0",
+        "version_code": 173,
         "package": "com.perfagent",
         "min_version": "3.24.2",
-        "file": "ACE-4.8.2.apk",
+        "file": "ACE-4.9.0.apk",
         "size": 1170565,
-        "sha256": "117fbdab44d725c6b03ce8cbbc471af93036335b1cbdefc6122abac60d61a679",
-        "notes": "修复点击概览目录「网络」「存储 I/O」不高亮：底部卡片以点击项为准，不再因 scrollspy 回退取消脉冲；点击后仍连续双次放大高亮后恢复原样。",
-        "published_at": "2026-12-28T07:41:56+08:00",
+        "sha256": "91b96842978577455096659feddf3cecfcf9cabb7234fdf0c360ec27d9085bc8",
+        "notes": "重做设置界面：只保留「通用」「高级」「关于」三个入口，点击进入子界面；主题移入通用，权限/辅助模块/内核接口/重置显示项移入高级；关于新增 ACE 简介、版本信息与检查更新按钮。",
+        "published_at": "2026-12-28T08:17:25+08:00",
         "signer_sha256": "f3c204e1bf5bf413acd2625994cafbd4a9e127009899ae49773923c1f7577ab0",
-        "url": "https://github.com/FlyForYou191/ACE-Android/releases/download/android-v4.8.2/ACE-4.8.2.apk",
-        "release_tag": "android-v4.8.2"
+        "url": "https://github.com/FlyForYou191/ACE-Android/releases/download/android-v4.9.0/ACE-4.9.0.apk",
+        "release_tag": "android-v4.9.0"
       }
     }
   }
