@@ -1,22 +1,22 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-28T09:09:22+08:00",
+  "generated_at": "2027-01-01T19:41:30+08:00",
   "base_url": "https://raw.githubusercontent.com/FlyForYou191/ACE-Android/main/",
   "channels": {
     "stable": {
       "android": {
-        "version": "4.10.0",
-        "version_code": 174,
+        "version": "4.11.0",
+        "version_code": 176,
         "package": "com.perfagent",
         "min_version": "3.24.2",
-        "file": "ACE-4.10.0.apk",
-        "size": 1174661,
-        "sha256": "b436621e4240d4208c209a27ae744e771c2f3a2a28f17da32fc379c216ba1b9d",
-        "notes": "底部四个标签栏加大（66dp、17sp、选中胶囊滑块）；点击底部标签在概览/调控/互联/设置之间切换时加入左右滑入 + 淡入淡出过渡动画，胶囊同步平滑滑动。",
-        "published_at": "2026-12-28T09:09:22+08:00",
+        "file": "ACE-4.11.0.apk",
+        "size": 1196297,
+        "sha256": "890b32e46e66efeb7414fe8a0de45cb7e590caa8b55402022192bc92469eca3f",
+        "notes": "移动端 4.11.0：互联页改版——新增互联总开关（默认关闭，打开后启动监听并显示 PIN）；本机 PIN 可复制、重置；输入 6 位 PIN 可搜索桌面端并确认连接；收到桌面端的连接请求可允许或拒绝。另：概览「本机信息」详情页加入打开过渡动画。",
+        "published_at": "2027-01-01T19:41:30+08:00",
         "signer_sha256": "f3c204e1bf5bf413acd2625994cafbd4a9e127009899ae49773923c1f7577ab0",
-        "url": "https://github.com/FlyForYou191/ACE-Android/releases/download/android-v4.10.0/ACE-4.10.0.apk",
-        "release_tag": "android-v4.10.0"
+        "url": "https://github.com/FlyForYou191/ACE-Android/releases/download/android-v4.11.0/ACE-4.11.0.apk",
+        "release_tag": "android-v4.11.0"
       }
     }
   }
